@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DebugMate AI - Smart Programming Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">⚡ DebugMate AI</div>
+        <span class="tagline">Your Intelligent Coding Companion</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Code Smarter. Debug Faster.</h1>
+            <p>
+                Your personal AI programming assistant.
+                Find errors, understand mistakes and improve your coding skills.
+            </p>
+        </section>
+
+        <section class="debugger-card">
+
+            <div class="section-heading">
+                <h2>Code Debugger</h2>
+                <p>Paste your code below and let AI analyze it.</p>
+            </div>
+
+            <label for="language">Select Programming Language</label>
+
+            <select id="language">
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="C">C</option>
+                <option value="C++">C++</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+
+            <label for="code">Enter Your Code</label>
+
+            <textarea
+                id="code"
+                placeholder="Paste your programming code here..."
+                spellcheck="false"></textarea>
+
+            <button id="debugButton" onclick="debugCode()">
+                ⚡ Analyze My Code
+            </button>
+
+            <div id="loading" class="loading hidden">
+                DebugMate AI is analyzing your code...
+            </div>
+
+            <section id="resultSection" class="result-section hidden">
+                <h2>AI Debugging Results</h2>
+                <div id="result" class="markdown-result"></div>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ using Python, Flask and Gemini AI</p>
+        <p>DebugMate AI © 2026</p>
+    </footer>
+
+    <!-- Code syntax highlighting -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+
+<!-- Markdown parser -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<!-- HTML sanitizer for safe rendering -->
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+<!-- Syntax highlighting -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+
+<!-- DebugMate AI JavaScript -->
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
